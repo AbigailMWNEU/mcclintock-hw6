@@ -1,0 +1,6 @@
+#!/bin/bash
+
+echo "Compiling BankApp..."
+g++ bankApp.cpp bankAccount.cpp -o bankApp
+echo "Done!"
+
